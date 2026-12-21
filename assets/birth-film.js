@@ -1,5 +1,6 @@
 /* Cutscene 01: shared cinematic canvas, no live state mutations. */
 (function(root){
+const portrait=new Image();portrait.src="assets/baby-bison.webp";
 const shots=[
 {end:5,tag:"FERMILAB / PRESENT DAY",lines:["Fermilab has been home to bison for decades.","This year, CMSDAS is getting a slightly different one."]},
 {end:11,tag:"BISON INITIALIZATION",lines:["Meet BISON. An experimental AI companion","learning particle physics alongside you."]},
@@ -7,11 +8,12 @@ const shots=[
 {end:22,tag:"BETWEEN SCHOOL ACTIVITIES",lines:["Visit BISON and interact with it.",""]},
 {end:29,tag:"GLOBAL EVENTS",lines:["At special events, the entire school plays together,","unlocking abilities and deciding what BISON becomes."]},
 {end:34,tag:"THE FUTURE IS YOURS",lines:["Your decisions will change its future.","And yours."]},
-{end:40,tag:"BISON",lines:["I understand that physicists here are fond of bison.","Can I be one?"]}
+{end:40,tag:"BISON",lines:["","Can I be a bison?"]}
 ];
 const ending=[{end:5,tag:"BISON",lines:["Hello, world. I have four legs.","Is this useful for particle physics?"]},{end:9,tag:"NARRATOR",lines:["Congratulations.","You are now collectively responsible for a bison."]},{end:15,tag:"INCOMING PACKAGE",lines:["BISON: That's strange.","I haven't sent anything yet."]}];
 function draw(g,time,variant,after=false){
 const seq=after?ending:shots;let i=seq.findIndex(s=>time<s.end);if(i<0)i=seq.length-1;const q=seq[i],start=i?seq[i-1].end:0,u=Math.max(0,Math.min(1,(time-start)/(q.end-start)));
+if(!after&&i===6&&portrait.complete&&portrait.naturalWidth){g.save();g.imageSmoothingEnabled=false;g.drawImage(portrait,0,0,960,540);g.restore();return "BISON — Can I be a bison?";}
 const r=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
 const txt=(s,x,y,size,c="#e7edf0",align="left")=>{g.font=(size>=28?"700 ":"500 ")+size+"px system-ui";g.textAlign=align;g.fillStyle=c;g.fillText(s,x,y)};
 let sky=g.createLinearGradient(0,0,0,410);sky.addColorStop(0,"#193f59");sky.addColorStop(.6,"#d2a875");sky.addColorStop(1,"#425f42");g.fillStyle=sky;g.fillRect(0,0,960,540);
