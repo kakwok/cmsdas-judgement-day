@@ -42,17 +42,47 @@ EVENT 00 — THE BIRTH OF BISON
 
 FERMILAB / PRESENT DAY
 
-This year, CMSDAS has a little AI companion.
-It will learn particle physics alongside you.
+Fermilab has been home to bison for decades.
+This year, CMSDAS is getting a slightly different one.
 
 BISON INITIALIZATION
 
-Analysis tools ........ Not installed
-Scientific papers ..... 0
-Avatar ................ Not selected
+Initializing BISON...
+Knowledge ........ General
+Physics experience  None
+Publications ...... 0
+Human supervisors . Entire CMSDAS
 
-BISON:
-Can I be a bison?
+Meet BISON. An experimental AI companion
+learning particle physics alongside you.
+
+ONE SCHOOL / ONE BISON
+
+Over the next three days, you'll help it grow.
+All of you. Together.
+
+BETWEEN SCHOOL ACTIVITIES
+
+Visit BISON and interact with it.
+
+Pet
+Feed
+cowsay
+
+GLOBAL EVENTS
+
+At special events, the entire school plays together,
+unlocking abilities and deciding what BISON becomes.
+
+THE FUTURE IS YOURS
+
+Your decisions will change its future.
+And yours.
+
+BISON
+
+I understand that physicists here are fond of bison.
+Can I be one?
 
 CHOOSE OUR BISON
 
@@ -60,18 +90,24 @@ Fluffy
 Tiny
 Shaggy
 
-Vote for your favorite.
-The winning appearance becomes our shared BISON.
+There is only one BISON. Everyone gets a vote.
 
-BISON:
-Hello, world.
+BISON
+
+Hello, world. I have four legs.
+Is this useful for particle physics?
+
+NARRATOR
+
+Congratulations.
+You are now collectively responsible for a bison.
 
 INCOMING PACKAGE
 
-Origin: 2057
-Delivery: Pending
+Sender ........ BISON
+Origin ........ 2057
+Contents ...... Software update
+Delivery ...... Pending
 
-BISON:
-Oh. Someone sent me something.
-
-Next global event: To be announced.
+BISON: That's strange.
+I haven't sent anything yet.
