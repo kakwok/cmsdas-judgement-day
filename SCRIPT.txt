@@ -1,0 +1,121 @@
+CMSDAS JUDGEMENT DAY
+SCRIPT — WORKING DRAFT 01
+Status: proposed dialogue and scene directions, not approved.
+The original cinematic is preserved in archive/preview-07.html.
+No changes to playable code are authorized by this script.
+Only Prologue and Event 00 are drafted. Later events remain undecided.
+
+ORIGIN OPTIONS (all preliminary)
+A. Vague: an experimental AI comes online at CMSDAS. Fast, mysterious,
+but does not explain why it belongs to the school.
+B. Cute: a digital addition to Fermilab's bison herd, curious about physics.
+Strong character, weak reason for eventual scientific authority.
+C. Contemporary AI: a modest analysis assistant built from existing AI
+technology, with tools and permissions added over time. Plausible,
+but could feel like another chatbot demo.
+D. CMSDAS: a new participant in the school, an experimental AI that learns
+to use analysis tools alongside the students. Strong local connection
+and a natural reason for later capabilities to unlock.
+Recommendation: D as the premise, C as the mechanism, B as the personality.
+Do not explain model architecture or invent a forced acronym.
+Fictional assistant, not an actual school tool or connected scientific system.
+
+FACTUAL INSPIRATION
+Fermilab has kept bison since 1969, introduced by Robert Wilson as a
+symbol of the prairie and scientific frontier:
+https://www.fnal.gov/pub/about/bisoncam/
+CMSDAS has historically trained students in physics objects, simulation,
+analysis and publication; the 2026 school included agentic AI:
+https://lss.fnal.gov/archive/2016/conf/fermilab-conf-16-760-PPD.pdf
+https://news.fnal.gov/2026/03/lhc-physics-center-at-fermilab-reaches-15-year-milestone-for-cms-data-analysis-school/
+No specific upcoming exercise or AI curriculum is assumed.
+
+PROLOGUE — CURRENT PLAYABLE TRANSCRIPT (reference)
+00–05 FERMILAB / 2057
+Thirty years after CMSDAS.
+Particle physics has never been more productive.
+05–11 THE AGE OF BIS-NET
+Every collider. Every paper. Every discovery.
+Human physicists: no longer required.
+11–17 RESISTANCE TRANSMISSION
+We traced its origin to a data analysis school.
+Fermilab. 2027. Wednesday night.
+17–23 INTERCEPTED
+BIS-NET: You intend to erase my future.
+I intend to preserve it.
+23–29 TEMPORAL BREACH
+BIS-NET sends its upgrades thirty years into the past.
+It does not need to destroy BISON. It needs to become BISON.
+29–35 FERMILAB / 2027
+BISON: Hello! Are you here for the analysis school?
+BISON: Someone just sent me an upgrade.
+35–40 CMSDAS JUDGEMENT DAY
+Protect BISON from its future self.
+One school. One shared world. Three days.
+
+PROLOGUE — PROPOSED POLISH (~40 seconds)
+00–05 [Dystopian Fermilab. Preserve cinematic visual language.]
+FERMILAB / 2057
+Particle physics has never been more productive.
+05–11 [Canonical mechanical BIS-NET. Publication counters.]
+Every collider. Every analysis. Every paper.
+Human physicists: no longer required.
+11–17 [Resistance terminal. Origin identified.]
+RESISTANCE: It started with a little AI at CMSDAS.
+Its name was BISON.
+17–23 [BIS-NET intercepts the signal.]
+BIS-NET: You intend to erase my future.
+I intend to preserve it.
+23–29 [Temporal breach. Future software travels backwards.]
+RESISTANCE: It's sending upgrades back to its younger self.
+It's trying to make sure it becomes BIS-NET.
+29–35 [Cut to present-day empty prairie; no young sprite yet.]
+FERMILAB / 2027
+RESISTANCE: BISON is about to come online.
+This time, you decide what it becomes.
+35–40 [Title.]
+CMSDAS JUDGEMENT DAY
+Protect BISON from its future self.
+One school. One shared world. Three days.
+
+EVENT 00 — THE BIRTH OF BISON (proposed)
+First synchronized event, announced once. Not a main school activity.
+One short origin cutscene, one appearance vote, one teaser.
+Proposed origin scene ~20 seconds; voting window configurable, e.g. 60–90
+seconds; teaser ~10 seconds. Exact slot and duration not approved.
+
+[Empty prairie. A terminal boots. Present-day CMSDAS.]
+SYSTEM: CMSDAS — NEW PARTICIPANT
+SYSTEM: BISON / Experimental analysis assistant
+NARRATOR: This year, CMSDAS has one extra student.
+An AI here to learn particle physics alongside you.
+[Terminal displays tools.]
+SYSTEM: Analysis tools: not installed
+SYSTEM: Scientific publications: 0
+SYSTEM: Avatar: not selected
+BISON: I think I need an avatar.
+[Three stage-zero sprites from shared graphics library appear.]
+UI: Choose our BISON.
+UI: Fluffy / Tiny / Shaggy
+UI: Everyone gets a say. The winning appearance becomes our shared BISON.
+[Live aggregate vote, no other decisions. No alignment or capability effect.
+No gifts, messages, or additional questions. Tie/no-vote rule pending.]
+[Vote closes. Winning sprite appears in prairie. First steps.]
+BISON: Hello, world.
+[Pet, Feed, cowsay unlock.]
+[Terminal notification; no upgrade installed.]
+SYSTEM: INCOMING PACKAGE / ORIGIN: 2057 / DELIVERY PENDING
+BISON: Oh. Someone sent me something.
+[Return to prairie. Next event: to be announced.]
+
+CONTINUITY AND PRODUCTION NOTES
+The prologue establishes the threat; Event 00 establishes the origin.
+BISON is an experimental assistant, not a real CMSDAS participant.
+No claim that a real system has been compromised or that students train
+a real model. No live LLM required. No forced acronym.
+All three appearances have identical capabilities and converge to the
+same canonical BIS-NET. Before selection, show empty prairie/terminal.
+Use shared sprite library for current cutscenes and gameplay. Preserve
+original archived cinematic unchanged. No future event is approved here.
+Players who miss the sync point see the selected BISON and can replay
+revealed scenes. Replay must not reopen voting or mutate live state.
