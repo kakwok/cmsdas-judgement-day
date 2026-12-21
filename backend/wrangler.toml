@@ -1,0 +1,13 @@
+name = "cmsdas-judgement-day"
+main = "src/index.js"
+compatibility_date = "2026-12-21"
+[vars]
+ALLOWED_ORIGIN = "https://kakwok.github.io"
+[[durable_objects.bindings]]
+name = "WORLD"
+class_name = "BisonWorld"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["BisonWorld"]
+[observability]
+enabled = false
