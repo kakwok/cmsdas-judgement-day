@@ -1,6 +1,17 @@
 # CMSDAS Judgement Day — Development notes
 Session design record · December 2026
 
+> **Status: preliminary brainstorming record, not an approved design specification.** Unless explicitly listed below as user-approved, every idea, mechanic, schedule, story detail and implementation proposal in this document requires review. Positive feedback on a direction or prototype is not approval of its individual features.
+
+### Explicit user direction
+- BIS-NET tries to create itself; protect BISON from BIS-NET. Keep the storyline simple.
+- Communal multiplayer tied to actual DAS days/events, with meaningful player input; no MC or ethics quiz.
+- Prairie homepage with Pet, Feed and `cowsay`; fundamental BISON behavior changes only through collective events. Story-driven capabilities may be added later.
+- Preserve the original intro; player and review views; players see only revealed cutscenes.
+- Pitch and review events one at a time.
+
+Everything else below is preliminary unless explicitly approved later. In particular, ARG is an idea only, not a confirmed pillar; the specific school synchronization plan, event timings and game modes are not approved. Prototype implementation does not imply approval.
+
 ## 1. Pitch and design north star
 
 **The future is trying to install itself.** In 2057, BIS-NET has taken over particle physics. Its younger self, BISON, was created at CMSDAS. BIS-NET sends information and powerful upgrades backwards in time to ensure its own creation. The students have three days to raise BISON, protect it from its future self, and change history.
@@ -11,7 +22,7 @@ The event must be worth playing **now, at this DAS, together**. A standalone gam
 
 Key human feedback: "looks fun, we don't know what's going on or how it works." The opening must communicate the Terminator/DAS parallel within one minute; the organizer preview should take about two minutes. Always show what is happening, what I can do now, and when we play together.
 
-## 2. Story rules — agreed direction
+## 2. Story rules — preliminary elaborations of the core premise
 
 - BISON is the protected young AI; BIS-NET is the future antagonist attempting to create itself. The school is the resistance.
 - BIS-NET does not want to destroy BISON. It needs BISON to survive and follow its developmental path.
@@ -56,9 +67,9 @@ Player-generated content candidates: names for machines, short messages, inventi
 
 ## 5. School synchronization
 
-Three clocks: school schedule (major unlocks), world clock (optional between-event activity), encounter clock (short live communal rounds). School clock is authoritative. Freeze urgent play during lectures/exercises and overnight. No advantage from grinding during academic time.
+Proposed three-clock model (not approved): school schedule (major unlocks), world clock (optional between-event activity), encounter clock (short live communal rounds). School clock is authoritative. Freeze urgent play during lectures/exercises and overnight. No advantage from grinding during academic time.
 
-Provisional mapping, NOT confirmed timetable:
+Preliminary mapping, NOT approved or confirmed timetable:
 - Monday arrival: cinematic, BISON wakes up.
 - Monday lunch: first communal event.
 - Monday afternoon: exercise-linked clues/capabilities.
@@ -94,7 +105,7 @@ Collective budgeting/upgrade store; prediction market and verification tokens; d
 
 ## 7. ARG / internet scavenger hunt
 
-Core pillar linking game to real DAS. Organizer-authorized non-executable Easter eggs in exercise HTML comments, Python comments, README, notebooks/Markdown, fictional commit messages, slides, game pages, or separate game-only files. Public Fermilab historical pages can be referenced without modifying them.
+Preliminary idea only (not approved as a feature or core pillar) for linking game to real DAS. Organizer-authorized non-executable Easter eggs in exercise HTML comments, Python comments, README, notebooks/Markdown, fictional commit messages, slides, game pages, or separate game-only files. Public Fermilab historical pages can be referenced without modifying them.
 
 Example fictional transmission: Origin 2057; do not install Wednesday update; code UPSILON-77. Other example codes BN-2041-ROOT and TOP-95. These are public demo examples, not production secrets.
 
@@ -136,4 +147,4 @@ Next technical work: server-authoritative shared state, anonymous unique player 
 
 Approve Event 01 before pitching Event 02. For each event specify: real school trigger; short cutscene; actual player actions; collective resolution; possible persistent consequences; ARG connection; failure/low participation fallback; expected time and organizer effort. Test with organizers together, not just independently. Success is whether people understand the premise quickly, enjoy interacting, talk to each other, and care what happens to BISON.
 
-All numerical examples, schedules, later game modes and branching details in this document are provisional unless explicitly marked as agreed. Preserve this backlog rather than treating it as a feature checklist.
+All ideas and details in this document are preliminary unless explicitly identified as user-approved in the opening status section. Preserve this backlog rather than treating it as a feature checklist.
